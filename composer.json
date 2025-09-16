@@ -1,0 +1,49 @@
+{
+    "name": "softbits/seo-helper",
+    "description": "SEO Helper package for Laravel & Softbits Platform. Provides easy-to-use tools for managing SEO meta tags, Open Graph, and structured data.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "seo",
+        "meta tags",
+        "open graph",
+        "structured data",
+        "softbits"
+    ],
+    "homepage": "https://softbits.net",
+    "authors": [
+        {
+            "name": "Softbits Tech",
+            "email": "info@softbits.net",
+            "homepage": "https://github.com/softbitstech",
+            "role": "Developer Team"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Softbits\\SeoHelper\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.1|^8.2|^8.3",
+        "softbits/platform": "*@dev",
+        "softbits/theme": "*@dev"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Softbits\\SeoHelper\\Providers\\SeoHelperServiceProvider"
+            ],
+            "aliases": {
+                "SeoHelper": "Softbits\\SeoHelper\\Facades\\SeoHelper"
+            }
+        }
+    },
+    "support": {
+        "issues": "https://github.com/softbitstech/seo-helper/issues",
+        "source": "https://github.com/softbitstech/seo-helper"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
