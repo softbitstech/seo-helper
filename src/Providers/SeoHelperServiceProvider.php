@@ -31,7 +31,7 @@ class SeoHelperServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $this
-            ->setNamespace('packages/seo-helper')
+            ->setNamespace('seo-helper')
             ->loadHelpers()
             ->loadAndPublishConfigurations(['general'])
             ->loadAndPublishViews()
